@@ -74,3 +74,20 @@ GetUsers | GET | https://jsonplaceholder.typicode.com/users | Content-Type: appl
 </body>
 
 </html>
+
+## Sample Template
+### Sample Template without Oauth https://github.com/sohambpatel/QUALITY/blob/main/src/main/resources/api_test_data.xlsx
+### Sample Template with Oauth https://github.com/sohambpatel/QUALITY/blob/main/src/main/resources/api_test_data_OauthSample.xlsx
+
+## Tips to Create Flawless Template
+1. All the columns are mandatory to fill, if you do not have data to fill into that column, please put na (na in any way like NA, na or Na)
+2. URL should be complete URL, which does include base URL + path params + query params
+3. Headers section should specify headers with ; (Semi colon) separated
+4. DO NOT PUT THE Authorization token in the excel template, its been handled as a part of framework.properties file (https://github.com/sohambpatel/QUALITY/blob/main/src/main/resources/framework.properties)
+5. Payload needs to be provided in case of PUT/POST/DELETE
+6. Put the expected status code
+7. Put the expected respond body (Response body is being verified as contains, meaning relative comparison and not exact comparison.)
+8. If you would like to skip any test, update skip? column to yes (yes in any form yes, YES or Yes)
+9. If you want to save some global variable from any test response, update GlobalVariableJsonorXMLPath with jsonpath or xmlpath based on the protocol
+10. Update the GlobalVariable name to store the value against
+11. Provide the value in this JsonorXML based on which protocol that particular test is using
